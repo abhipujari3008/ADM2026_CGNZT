@@ -1,0 +1,5 @@
+bank.name=asdf
+bank.address=Chennai
+bank.cname=asdf
+bank.accno=1111
+bank.acctype=Saving
